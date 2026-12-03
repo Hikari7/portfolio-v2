@@ -19,6 +19,6 @@
     "automerge": true
   },
   "constraints": {
-    "npm": "<12"
+    "npm": "<13"
   }
 }
